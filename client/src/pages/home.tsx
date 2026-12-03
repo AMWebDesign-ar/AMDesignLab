@@ -51,9 +51,9 @@ function useCountUp(target: number, duration: number = 2000, startOnView: boolea
   return { count, ref };
 }
 
-const WHATSAPP_LINK = "https://wa.me/542236663939";
 const EMAIL = "contacto@amdesignlab.com.ar";
 const PHONE = "5492236663939";
+const WHATSAPP_LINK = `https://wa.me/${PHONE}`;
 
 const fadeInUp = {
   initial: { opacity: 0, y: 30, scale: 0.97 },
@@ -243,9 +243,9 @@ function HeroSection() {
           data-testid="text-hero-title"
           style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
         >
-          <span className="font-medium tracking-[0.04em] text-[0.92em] bg-gradient-to-r from-[#5a8abf] via-[#7ba8d4] to-[#4a7aaf] bg-clip-text text-transparent opacity-[0.75]">Tu web</span> <span className="font-semibold tracking-[0em]" style={{ color: '#E6EDF5' }}>lista para vender</span>
+          <span className="font-medium tracking-[0.04em] text-[0.92em] bg-gradient-to-r from-[#5a8abf] via-[#7ba8d4] to-[#4a7aaf] bg-clip-text text-transparent opacity-[0.75]">Páginas web</span> <span className="font-semibold tracking-[0em]" style={{ color: '#E6EDF5' }}>para negocios</span>
           <br />
-          <span className="font-light tracking-[0em] leading-[1.5] text-[0.88em]" style={{ color: '#C8D3E0' }}>y posicionar</span>
+          <span className="font-light tracking-[0em] leading-[1.5] text-[0.88em]" style={{ color: '#C8D3E0' }}>de Mar del Plata</span>
         </motion.h1>
         
         <motion.p 
@@ -254,7 +254,7 @@ function HeroSection() {
           variants={fadeInUp}
           data-testid="text-hero-subtitle"
         >
-          Diseño, estrategia digital y crecimiento online para tu marca
+          Diseñamos sitios a medida para comercios y profesionales, con integración de WhatsApp y turnos online.
         </motion.p>
         
         <motion.div 
