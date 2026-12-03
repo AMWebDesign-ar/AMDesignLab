@@ -254,7 +254,7 @@ function HeroSection() {
           variants={fadeInUp}
           data-testid="text-hero-subtitle"
         >
-          Diseñamos sitios a medida para comercios y profesionales, con integración de WhatsApp y turnos online.
+          Desarrollamos sitios web, tiendas online y automatizaciones a medida para negocios, empresas y profesionales.
         </motion.p>
         
         <motion.div 
